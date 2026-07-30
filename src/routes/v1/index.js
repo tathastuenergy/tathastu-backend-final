@@ -7,7 +7,8 @@ const estimateRoute = require('./estimate.route')
 const inventoryRoute = require('./inventory.route')
 const invoiceRoute = require('./invoice.route');
 const companyRoute = require('./company.route');
-const paymentRoute = require('./payment.route')
+const paymentRoute = require('./payment.route');
+const expenseRoute = require('./expense.route');
 
 const router = express.Router();
 
@@ -47,6 +48,10 @@ const defaultRoutes = [
   {
     path: '/payment',
     route: paymentRoute
+  },
+  {
+    path: '/expense',
+    route: expenseRoute
   }
 ];
 

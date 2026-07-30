@@ -6,4 +6,5 @@ module.exports.customerController = require('./customer.controller');
 module.exports.inventoryController = require('./inventory.controller');
 module.exports.invoiceController = require('./invoice.controller');
 module.exports.companyController = require('./company.controller');
-module.exports.PaymentController = require('./payment.controller')
+module.exports.PaymentController = require('./payment.controller');
+module.exports.ExpenseController = require('./expense.controller');

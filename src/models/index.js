@@ -7,4 +7,5 @@ module.exports.Inventory = require('./inventory.model');
 module.exports.Invoice = require('./invoice.model');
 module.exports.Counter = require('./counter.model');
 module.exports.Company = require('./company.model');
-module.exports.Payment = require('./payment.model')
+module.exports.Payment = require('./payment.model');
+module.exports.Expense = require('./expense.model');
